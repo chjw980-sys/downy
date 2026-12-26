@@ -6,6 +6,12 @@ Windows 화면 구석의 아기 오리를 누르면 인폼노트에서 지난 �
 
 **사내 개발용 Goal 프롬프트와 디자인 원본**을 담은 저장소입니다. 현재 배포용 앱은 포함하지 않습니다.
 
+## DOWN Agent 사내 개발용 프롬프트 15단계
+
+[통합본 열기](prompts/DOWN-Agent.md) · [STEP 00~14 개별 파일 목록](prompts/DOWN-Agent/README.md) · [STEP 00 시작](prompts/DOWN-Agent/STEP_00.md) · [중단 후 재개](prompts/DOWN-Agent/RESUME.md)
+
+기존 순서대로 한 단계씩 실행하려면 위 원본을 사용하세요. 인폼노트와 미니 팝업을 먼저 구현하려면 아래 Goal 모드를 선택하세요. 두 절차를 연이어 실행할 필요는 없습니다.
+
 ## Goal 모드에서 시작하기
 
 **프롬프트만 복사할 경우** [GOAL.md 열기](GOAL.md)에서 코드 블록 하나를 복사해 사내 코딩 에이전트의 Goal 입력란에 붙여 넣으세요. 이전 대화나 별도 스킬 설치가 필요 없습니다.
