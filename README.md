@@ -6,6 +6,16 @@ Windows 화면 구석의 아기 오리를 누르면 인폼노트에서 지난 �
 
 **사내 개발용 Goal 프롬프트와 디자인 원본**을 담은 저장소입니다. 현재 배포용 앱은 포함하지 않습니다.
 
+## Downy V4 화면 체험
+
+**[Downy-V4.html 열기](Downy-V4.html)** → 오른쪽 위 **Download raw file** 버튼으로 저장한 뒤 브라우저에서 여세요. 아이콘과 가상 기록이 내장되어 있어 HTML 한 파일만 있으면 됩니다. 사내 시스템에 연결하지 않습니다.
+
+상단의 **알림 재생**을 눌러 미니 알림에서 상세 화면으로 이동하세요. 조치 항목을 누르면 원문이 펼쳐집니다. `Ctrl + K`로 검색하고, `…` 메뉴에서 다른 에러와 로그 연결 실패를 시험할 수 있습니다.
+
+![Downy 미니 알림](assets/Downy-V4-alert.png)
+
+![Downy V4 상세 화면](assets/Downy-V4.png)
+
 ## 15단계 자동 실행
 
 **[Goal 입력문 열기](GOAL.md)** · [파일 없이 복사할 전체 Goal](GOAL-15-FULL.md) · [전체 자료 ZIP](https://github.com/chjw980-sys/downy/archive/refs/heads/main.zip)
